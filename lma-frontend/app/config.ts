@@ -3,9 +3,9 @@ import { ethers } from 'ethers';
 // ==========================================
 // 1. DEPLOYED ADDRESSES HERE
 // ==========================================
-export const REGISTRY_ADDRESS = "0x27646d51736DA24FFC25ba3397E83B5d34F5D487";
-export const FACTORY_ADDRESS = "0x523db7621633B0AB68c74F537f0186c51aa5Cf6A"; 
-export const SWAP_ADDRESS = "0x335Db8BdEd69974495f8ce01dCD0959bca4b14E5"; 
+export const REGISTRY_ADDRESS = "0x740FF2EEE07d69B2eB125Eed2f105BF56F41b391";
+export const FACTORY_ADDRESS = "0xAB96709765874A08577793195875deF4D0F2c5f9"; 
+export const SWAP_ADDRESS = "0xD6B07642EfEda8d7019C1e17604D61ADd32FE2fE"; 
 export const USDC_ADDRESS = "0xF059d67EA5Df0E050252dd7652E1A9B9C8aD2C1E"; 
 
 // ==========================================
